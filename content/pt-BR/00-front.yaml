@@ -17,28 +17,28 @@ pages:
       left:
       - h3: As cores das bolinhas
       - legend:
-          tap: (TAP) Aperte e solte logo em seguida. Rápido!
-          press: (PRESS) Aperte uma tecla (branca ou preta).
-          hold: (HOLD) Deixe o dedo APERTANDO enquanto faz a próxima coisa.
-          turn: (TURN) Gire um knob. Um clique de cada vez ou girando direto.
-          look: (LOOK) Confira a tela (screen).
+          tap: Aperte e solte logo em seguida. Rápido!
+          press: Aperte uma tecla (branca ou preta).
+          hold: Deixe o dedo APERTANDO enquanto faz a próxima coisa.
+          turn: Gire um knob. Um clique de cada vez ou girando direto.
+          look: Confira a tela.
       right:
       - h3: Como as coisas aparecem escritas
       - notation:
         - ["[btn:PLAY]", "um botão"]
         - ["[knob:KNOB 2]", "um knob (botão de girar)"]
-        - ["[w:5]", "tecla branca (white key) número 5"]
-        - ["[b:1]", "tecla preta (black key) número 1"]
+        - ["[w:5]", "tecla branca número 5"]
+        - ["[b:1]", "tecla preta número 1"]
         - ["[scr:KEY C]", "palavras na tela"]
         - ["[btn:SEQ] + [w:3]", "**segure** SEQ e, sem soltar, aperte a tecla 3"]
   - h3: As caixas
   - cols:
       left:
-      - tip: (PRO TIP) Truques extras que produtores de verdade usam.
+      - tip: Truques extras que produtores de verdade usam.
       right:
-      - oops: (OOPS!) Como consertar quando algo dá errado. (Vai dar. Tudo bem.)
+      - oops: Como consertar quando algo dá errado. (Vai dar. Tudo bem.)
   - mission:
-      title: Missões (Missions)
+      title: Missões
       items:
       - No fim de cada seção tem uma missão. Marque o quadrinho quando conseguir.
       - Não existe resposta errada. Se ficou legal, ESTÁ legal.
@@ -46,4 +46,4 @@ pages:
       title: Sua jornada
       items: [1 · Conheça, 2 · Beats, 3 · Som e efeitos, 4 · Melodia, 5 · Músicas]
       body: >-
-        Travou? Vá para as páginas de **SOCORRO!** (HELP!) no fim do livro. Tem uma cola (cheat sheet) nas últimas páginas.
+        Travou? Vá para as páginas de **SOCORRO!** no fim do livro. Tem uma cola nas últimas páginas.

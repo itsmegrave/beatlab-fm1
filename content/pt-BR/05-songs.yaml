@@ -3,36 +3,36 @@ pages:
 
 - layout: opener
   title: Músicas
-  sub: Um loop é legal. Uma MÚSICA (SONG) leva as pessoas numa viagem.
+  sub: Um loop é legal. Uma MÚSICA leva as pessoas numa viagem.
   learn:
   - "Entender as seções (sections): intro, build, drop, outro"
-  - Salvar loops nos espaços (slots) A, B, C e D
+  - Salvar loops nos espaços A, B, C e D
   - Mudar e consertar um loop salvo
   - Tocar sua música ao vivo ou gravar a ordem
   - Começar do zero
 
 - title: Como uma música funciona
   lead: >-
-    Uma música é um punhado de loops tocados em ordem. O FM-1 tem 4 espaços (slots) para loops, chamados
+    Uma música é um punhado de loops tocados em ordem. O FM-1 tem 4 espaços para loops, chamados
     **seções** (sections): **A**, **B**, **C** e **D**.
   blocks:
   - sections:
-    - {letter: A, name: INTRO, hint: só bateria e acordes}
-    - {letter: B, name: BUILD, hint: "entra o baixo, abre o filtro"}
+    - {letter: A, name: INTRO, hint: só bateria e acordes (chords)}
+    - {letter: B, name: BUILD, hint: "entra o baixo, abre o filtro (filter)"}
     - {letter: C, name: DROP, hint: tudo!}
     - {letter: D, name: BREAK, hint: "sem bateria, de boa"}
   - h3: "Aí uma música pode ser assim:"
   - songline: [[A, 4 compassos (bars)], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
   - h3: "O truque: faça o DROP primeiro"
   - p: >-
-      Faça primeiro o seu loop maior e melhor: beat, baixo (bass), acordes (chords), melodia (melody). Depois faça as outras
+      Faça primeiro o seu loop maior e melhor: beat, baixo, acordes, melodia. Depois faça as outras
       seções **tirando coisas**. É muito mais fácil do que começar do nada toda vez.
   - cols:
       left:
       - tip:
           title: SEU LOOP DE TRABALHO
           body: >-
-            O que você está tocando e editando agora é o seu **loop de trabalho** (working loop). As seções A–D são
+            O que você está tocando e editando agora é o seu **loop de trabalho**. As seções A–D são
             como os espaços de salvar de um videogame. Você copia seu loop para um espaço, e pode
             carregar um espaço de volta para o seu loop.
       right:
@@ -62,12 +62,12 @@ pages:
   - steps:
     - hold: "[btn:SAVE] + [w:7]: seu loop completo fica salvo como **C** (o drop). A tela mostra [scr:SAVED C]."
     - hold: >-
-        Faça a **intro**: pare a música, escolha o track 4 e apague o bumbo (kick), com [btn:EDIT] + [w:1], e
-        limpe o baixo (bass), no track 1, segurando [btn:REC]. Depois [btn:SAVE] + [w:5] para salvar como **A**.
+        Faça a **intro**: pare a música, escolha o track 4 e apague o bumbo ([btn:EDIT] + [w:1]) e
+        limpe o baixo (track 1, segure [btn:REC]). Depois [btn:SAVE] + [w:5] para salvar como **A**.
     - hold: >-
         [btn:SAVE] + [w:3] (com a música parada) carrega o drop de volta. Transforme ele num **build**.
         Salve com [btn:SAVE] + [w:6] como **B**.
-    - hold: "Carregue o C de novo e limpe a bateria (drums), no track 4, segurando [btn:REC]. Salve com [btn:SAVE] + [w:8] como **D**."
+    - hold: "Carregue o C de novo e limpe a bateria (track 4, segure [btn:REC]). Salve com [btn:SAVE] + [w:8] como **D**."
   - oops:
       title: SALVANDO POR CIMA DE UMA SEÇÃO
       body: >-
@@ -87,8 +87,8 @@ pages:
       right:
       - steps:
         - tap: "[btn:PLAY] para **parar**."
-        - hold: "[btn:SAVE] + [w:2]. Agora a seção B é o seu loop de trabalho (working loop)."
-        - press: "Mude o que quiser: bateria (drums), baixo (bass), sons, efeitos (effects), andamento (tempo)."
+        - hold: "[btn:SAVE] + [w:2]. Agora a seção B é o seu loop de trabalho."
+        - press: "Mude o que quiser: bateria, baixo, sons, efeitos, andamento (tempo)."
         - hold: "[btn:SAVE] + [w:6] e aperte [w:6] de novo em até 3 segundos. B foi atualizada!"
   - h3: Trocando de loop ao vivo
   - p: >-
@@ -142,7 +142,7 @@ pages:
       marks: ["1 SAVE hold", "2 W13 press", "3 PLAY tap"]
       lit: {W13: yellow}
   - p: >-
-      Segure [btn:SAVE] e aperte [w:13]: a tela passa para o modo **música** (song mode). Aperte [btn:PLAY]: sua
+      Segure [btn:SAVE] e aperte [w:13]: a tela passa para o modo **música** (song). Aperte [btn:PLAY]: sua
       música inteira toca do começo ao fim! Faça [btn:SAVE] + [w:13] de novo para voltar ao modo **loop**.
 
 - title: Comece do zero
@@ -187,7 +187,7 @@ pages:
     - "Som do baixo (1):"
     - "Som dos acordes (2):"
     - "Som da melodia (3):"
-  - h3: Ordem da música (escreva uma seção, ou section, e os compassos, ou bars, em cada quadro)
+  - h3: "Ordem da música: escreva uma seção (section) e os compassos (bars) em cada quadro"
   - slots: {count: 8, label: compassos}
   - mission:
       title: A grandona
@@ -195,7 +195,7 @@ pages:
       - Monte o loop do DROP e salve como C.
       - Faça A, B e D tirando coisas.
       - Ponha a música em ordem e salve.
-      - Toque no modo música (song mode), do começo ao fim.
+      - Toque no modo música (song), do começo ao fim.
       - Toque para a sua família. Faça uma reverência.
   - cert:
       title: ★ CERTIFICADO DE BEATMAKER ★

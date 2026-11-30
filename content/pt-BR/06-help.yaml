@@ -8,16 +8,16 @@ pages:
       style: help
       rows:
       - ["Está tudo confuso e me perdi em alguma tela", "Toque [btn:HOME]. Você volta para a tela TRACKS. Sempre funciona."]
-      - ["Não sai som nenhum", "Aumente o [knob:MASTER]. Segure [btn:GLO] e confira se nada está mutado (o quadradinho MUTE de um track mutado fica cinza-escuro: aperte a tecla dele para ele acender colorido). Tem fone ligado?"]
-      - ["As teclas fazem coisas estranhas, um botão está piscando", "Tem uma camada (layer) travada. Toque [btn:HOME] para destravar."]
-      - ["As teclas pretas não fazem som", "Os acordes (chords) ou as teclas mágicas (magic keys) estão ligados. Segure [btn:SEL]: [knob:KNOB 1] em [scr:OFF] e [knob:KNOB 3] em [scr:OFF]. (Ou foi você que ajustou assim. Aí está tudo certo!)"]
-      - ["Uma tecla toca um acorde inteiro", "O modo de acorde (chord mode) está ligado: segure [btn:SEL], [knob:KNOB 1] em [scr:OFF]. Ou é um som de STAB."]
+      - ["Não sai som nenhum", "Aumente o [knob:MASTER]. Segure [btn:GLO] e confira se nada está mutado (mute). O quadradinho MUTE de um track mutado fica cinza-escuro: aperte a tecla dele para ele acender colorido. Tem fone ligado?"]
+      - ["As teclas fazem coisas estranhas, um botão está piscando", "Tem uma camada travada (lock). Toque [btn:HOME] para destravar."]
+      - ["As teclas pretas não fazem som", "Os acordes (chords) ou as teclas mágicas estão ligados. Segure [btn:SEL]: [knob:KNOB 1] em [scr:OFF] e [knob:KNOB 3] em [scr:OFF]. (Ou foi você que ajustou assim. Aí está tudo certo!)"]
+      - ["Uma tecla toca um acorde inteiro", "O modo de acorde está ligado: segure [btn:SEL], [knob:KNOB 1] em [scr:OFF]. Ou é um som de STAB."]
       - ["Gravei uma coisa horrível", "[btn:EDIT] + [btn:OCT-] = desfazer (undo). Ou segure [btn:REC] por 2 segundos para limpar o track."]
       - ["Está gravando e eu não quero", "A luz do REC está acesa. Toque [btn:REC] para parar de gravar."]
-      - ["Minhas notas mudaram um pouquinho de lugar depois de gravar", "É normal. O FM-1 encaixa as notas no tempo (beat) para soarem certinhas."]
+      - ["Minhas notas mudaram um pouquinho de lugar depois de gravar", "É normal. O FM-1 encaixa as notas no tempo para soarem certinhas."]
       - ["Um som que eu mexi ficou horrível", "Gire [knob:PRESETS] um clique e volte. Ele recarrega."]
       - ["A tela mostra [scr:STOP THE SONG FIRST]", "Aperte [btn:PLAY] para parar e tente de novo."]
-      - ["A tela mostra [scr:EMPTY SECTION: REC]", "Não tem nada salvo nessa seção. Salve um loop nela antes ([btn:SAVE] + [w:5]–[w:8])."]
+      - ["A tela mostra [scr:EMPTY SECTION: REC]", "Não tem nada salvo nessa seção (section). Salve um loop nela antes ([btn:SAVE] + [w:5]–[w:8])."]
       - ["A tela mostra [scr:AGAIN: ...]", "Ela quer que você confirme. Gire o knob mais um clique para fazer, ou deixe quieto para cancelar."]
       - ["O FM-1 não liga", "Carregue com o cabo USB-C."]
       - ["Botões ou knobs fazem a coisa errada", "Chame um adulto e mostre a próxima página."]
@@ -31,7 +31,7 @@ pages:
       left:
       - h3: Backups e várias músicas
       - p: >-
-          O FM-1 guarda uma música (song), com as seções (sections) A–D. Para guardar mais, abra o editor web no Chrome ou
+          O FM-1 guarda uma música, com as seções (sections) A–D. Para guardar mais, abra o editor web no Chrome ou
           no Edge num computador, ligue o FM-1 por USB-C (cabo de dados, sem hub) e clique em **Connect**:
       - url: isod89.github.io/sloop-fm1/webapp/editor/
       - p: >-
@@ -76,8 +76,8 @@ pages:
           - ["[btn:REC]", "grava agora / para de gravar"]
           - ["segure [btn:REC] 2 s", "limpa este track"]
           - ["[btn:HOME]", "volta para a TRACKS"]
-          - ["[btn:OCT-] [btn:OCT+]", "oitava (octave) abaixo / acima (os dois: meio)"]
-          - ["[btn:SEQ] na bateria (drums)", "o grid (de novo: kit, som)"]
+          - ["[btn:OCT-] [btn:OCT+]", "oitava (octave) abaixo / acima; os dois: meio"]
+          - ["[btn:SEQ] na bateria", "o grid (de novo: kit, som)"]
           - ["[btn:SAVE] na TRACKS", "tela SONG"]
       - h3: Knobs
       - table:
@@ -103,9 +103,9 @@ pages:
           style: cs
           rows:
           - ["[btn:FX] + tecla", "efeito na hora (punch-in)"]
-          - ["[btn:FX] + [knob:KNOB 1]", "filtro de DJ (DJ filter)"]
+          - ["[btn:FX] + [knob:KNOB 1]", "filtro (filter) de DJ"]
           - ["[btn:FX] + [knob:KNOB 3]", "duck / pulsar"]
-          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco (throw)"]
+          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco (echo)"]
           - ["[btn:ARP] + tecla", "rufo (roll) / nota repetida"]
           - ["[btn:SEQ] + tecla", "liga / desliga um passo (step)"]
           - ["[btn:SEQ] + [knob:KNOB 2]", "velocidade dos passos (DIV)"]
@@ -113,7 +113,7 @@ pages:
           - ["[btn:SEL] + tecla", "tom (key) da música"]
           - ["[btn:SEL] + [knob:KNOB 1]", "acordes (chords)"]
           - ["[btn:SEL] + [knob:KNOB 2]", "escala (scale)"]
-          - ["[btn:SEL] + [knob:KNOB 3]", "teclas mágicas (magic keys: WHITE)"]
+          - ["[btn:SEL] + [knob:KNOB 3]", "teclas mágicas (WHITE)"]
           - ["[btn:GLO] + [w:1]–[w:4]", "mutar (mute)"]
           - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
           - ["[btn:GLO] + [w:9]", "virada (fill)"]
@@ -121,19 +121,19 @@ pages:
           - ["[btn:SAVE] + [w:1]–[w:4]", "toca a seção (section) A–D"]
           - ["[btn:SAVE] + [w:5]–[w:8]", "salva a seção A–D"]
           - ["[btn:SAVE] + [w:13]", "modo loop ↔ música (song)"]
-          - ["[btn:SAVE] + [w:14]", "grava a ordem (song order)"]
-          - ["qualquer camada (layer) + [btn:HOME]", "trava aberta (lock)"]
+          - ["[btn:SAVE] + [w:14]", "grava a ordem da música"]
+          - ["qualquer camada + [btn:HOME]", "trava aberta (lock)"]
 
 - title: "Cola: teclas"
   blocks:
-  - h3: Sons de bateria (drum sounds), track 4
+  - h3: Sons de bateria (track 4)
   - panel: {view: keys, lit: drums, key_numbers: true, white_labels: drums, key_text: black-numbers, black_labels: grid}
   - note: Rótulos em cima das teclas pretas = qual peça elas escolhem no grid.
-  - h3: Efeitos na hora (punch-in effects), segurando FX
+  - h3: Efeitos na hora (punch-in), segurando FX
   - fxkeys: true
   - h3: Andamentos (tempos)
   - tempos: [[Hip hop, 85–95], [House, 120–126], [Techno, 125–135], [Dubstep, "140"], [Trap, "140"], [Drum & bass, 170–176]]
-  - h3: "Teclas mágicas (magic keys: key C, MIN, WHITE)"
+  - h3: Teclas mágicas (key C, MIN, WHITE)
   - p: >-
-      [w:5] e [w:12] = notas de casa (home notes). Acordes (chords): [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
+      [w:5] e [w:12] = notas de casa. Acordes (chords): [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
       [w:9] Gm · [w:10] A♭ · [w:11] B♭
