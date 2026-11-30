@@ -191,7 +191,7 @@ pages:
   - h3: Como ler as receitas
   - p: >-
       As próximas páginas têm receitas de beat (beat recipes). Cada linha é uma peça de bateria. Os quadrados
-      coloridos são os passos para ligar. O número dentro do quadrado é a tecla branca que você aperta.
+      coloridos são os passos (steps) para ligar. O número dentro do quadrado é a tecla branca que você aperta.
   - grid: [[KICK, [1, 5, 9, 13]]]
   - p: >-
       Então esta linha quer dizer: aperte [b:1] para escolher KICK e depois aperte [w:1] [w:5] [w:9] [w:13].
@@ -212,7 +212,7 @@ pages:
     bumbo e outro faz o beat ir **tum-TSS tum-TSS**.
   level_up: >-
     Ponha um **SHAKER** ([b:10]) em todos os passos (steps), de 1 a 16. Mais tarde, quando tiver baixo (bass) ou
-    acordes (chords) (Parte 4), segure [btn:FX] e gire [knob:KNOB 3] (DUCK) para os sintetizadores pulsarem
+    acordes (chords) (Parte 4), segure [btn:FX] e gire [knob:KNOB 3] (DUCK) para os sintetizadores (synths) pulsarem
     junto com o bumbo, igual música de balada.
   mission:
     title: Techno
@@ -259,13 +259,13 @@ pages:
     **TUM - TÁ - - TUM - TÁ**. Esse ritmo se chama **two-step**.
   level_up: >-
     Aumente um pouco o swing: na tela [scr:TRACKS], gire [knob:KNOB 1] (swing) até uns **20%**.
-    O chimbal fica gingado. Depois troque o chimbal (HAT) pelo prato de condução, RIDE ([b:9]).
+    O chimbal (hat) fica gingado. Depois troque o chimbal (HAT) pelo prato de condução, RIDE ([b:9]).
   mission:
     title: DnB
     items:
     - Monte o two-step a 174.
     - Diminua para 140 e depois acelere para 180. Onde fica melhor?
-    - Ponha um bumbo fantasma (ghost kick) no passo 14.
+    - Ponha um bumbo fantasma (ghost kick) no passo (step) 14.
 
 - class: rec
   blocks:
@@ -294,7 +294,7 @@ pages:
           small: true
           items:
           - turn: "[knob:KNOB 1] até [scr:SNARE]."
-          - turn: "[knob:KNOB 2] até o passo **8**."
+          - turn: "[knob:KNOB 2] até o passo (step) **8**."
           - turn: "[knob:KNOB 4] (LEVEL) até [scr:SOFT] ou [scr:GHOST]."
           - say: Faça o mesmo nos passos 10 e 16.
       right:
@@ -359,7 +359,7 @@ pages:
     - title: Viradas (fills)
       body: >-
         Segure [btn:GLO] + segure [w:9]: a bateria faz uma **virada** enquanto você segura.
-        [btn:GLO] + [w:10]: o próximo compasso inteiro vira uma virada.
+        [btn:GLO] + [w:10]: o próximo compasso (bar) inteiro vira uma virada.
     - title: Dobre o beat (double it)
       body: >-
         Segure [btn:EDIT] e gire [knob:KNOB 2] para a direita: o beat fica duas vezes mais longo

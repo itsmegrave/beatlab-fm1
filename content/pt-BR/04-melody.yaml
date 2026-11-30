@@ -3,7 +3,7 @@ pages:
 
 - layout: opener
   title: Melodia
-  sub: Linhas de baixo (basslines), acordes (chords) e melodias (melodies). É aqui que o beat vira MÚSICA.
+  sub: Linhas de baixo (basslines), acordes (chords) e melodias (tunes). É aqui que o beat vira MÚSICA.
   learn:
   - Escolher sons de baixo, de acorde e de lead
   - Usar as teclas mágicas (magic keys) para toda nota combinar
@@ -98,7 +98,7 @@ pages:
       - oops:
           title: NÃO GOSTOU?
           body: >-
-            Segure [btn:EDIT] + [btn:OCT-] para desfazer e tente de novo. Ou segure [btn:REC] por
+            Segure [btn:EDIT] + [btn:OCT-] para desfazer (undo) e tente de novo. Ou segure [btn:REC] por
             2 segundos para apagar o track 1 inteiro.
   - h3: "Ou: ponha as notas no grid"
   - p: "Mais fácil para linhas de baixo rápidas e saltitantes:"
@@ -106,14 +106,14 @@ pages:
       small: true
       items:
       - press: Toque uma vez a nota que você quer, por exemplo [w:5].
-      - hold: "[btn:SEQ]. Agora as teclas brancas voltam a ser passos, igual ao grid da bateria."
+      - hold: "[btn:SEQ]. Agora as teclas brancas voltam a ser passos (steps), igual ao grid da bateria."
       - press: Aperte os passos onde essa nota deve tocar. Solte o SEQ.
       - say: Toque outra nota, segure o SEQ de novo e ponha os passos dela. Repita!
 
-- title: Receitas de linha de baixo
+- title: Receitas de linha de baixo (bassline recipes)
   lead: >-
     Use as **teclas mágicas** (magic keys: key C, escala MIN, teclas WHITE). Depois use o jeito do grid: toque
-    a tecla, segure [btn:SEQ] e aperte os passos.
+    a tecla, segure [btn:SEQ] e aperte os passos (steps).
   blocks:
   - cols3:
     - - brec:
@@ -146,7 +146,7 @@ pages:
           title: DRUM & BASS
           colour: blue
           meta: "[scr:REESE] · 174"
-          intro: "Notas longas que rosnam. Grave ao vivo, uma a cada um ou dois compassos:"
+          intro: "Notas longas que rosnam. Grave ao vivo, uma a cada um ou dois compassos (bars):"
           table:
             head: [Segure, Durante]
             rows:
@@ -200,7 +200,7 @@ pages:
       - tip:
           title: QUALQUER SOM PODE WOBBLAR
           body: >-
-            Experimente o LFO num pad ou num acorde. Ajuste o FLT no LFO DEST e deixe bem lento.
+            Experimente o LFO num pad ou num acorde (chord). Ajuste o FLT no LFO DEST e deixe bem lento.
             Parece que o som está respirando.
   - mission:
       title: Wobble
@@ -226,7 +226,7 @@ pages:
             Aperte [w:5]. Um acorde inteiro! Cada tecla branca toca um acorde diferente, e todos
             combinam com o seu tom (key).
   - h3: A progressão "épica" (epic progression)
-  - p: "Toque estes acordes um depois do outro, um compasso cada. Muita música de pista usa essa sequência:"
+  - p: "Toque estes acordes um depois do outro, um compasso (bar) cada. Muita música de pista usa essa sequência:"
   - prog: [[5, Dó menor (Cm)], [10, Lá♭ (A♭)], [8, Fá menor (Fm)], [9, Sol menor (Gm)]]
   - cols:
       left:
@@ -250,8 +250,8 @@ pages:
       left:
       - steps:
         - hold: >-
-            No track **2** (com os acordes ligados), segure [btn:SEQ] e gire [knob:KNOB 2] (DIV)
-            até [scr:1/4]. Cada passo agora dura um tempo inteiro, então 16 passos = 4 compassos.
+            No track **2**, com os acordes (chords) ligados, segure [btn:SEQ] e gire [knob:KNOB 2] (DIV)
+            até [scr:1/4]. Cada passo (step) agora dura um tempo (beat) inteiro, então 16 passos = 4 compassos.
         - press: Solte. Aperte [w:5], o acorde de Dó menor (C minor), uma vez.
         - hold: "[btn:SEQ] e aperte os passos [w:1] [w:2] [w:3] [w:4]. Solte."
         - press: "Aperte [w:10]. Segure [btn:SEQ] e aperte os passos [w:5] [w:6] [w:7] [w:8]."
@@ -259,7 +259,7 @@ pages:
         - press: "Aperte [w:9]. Segure [btn:SEQ] e aperte os passos [w:13] [w:14] [w:15] [w:16]."
         - tap: "[btn:PLAY]. Acordes enormes e sombrios embaixo do seu beat!"
       right:
-      - screen: {img: seq-layer, width: 58mm, caption: "Segurando SEQ num track de sintetizador: os quadrados acesos são passos com nota."}
+      - screen: {img: seq-layer, width: 58mm, caption: "Segurando SEQ num track de sintetizador (synth): os quadrados acesos são passos com nota."}
       - tip:
           title: DEIXE MAIS SUAVE
           body: >-
@@ -288,7 +288,7 @@ pages:
       ratio: w55
       left:
       - h3: Uma melodia-chiclete (hook) para começar
-      - p: "Use o jeito do grid: toque a nota, segure [btn:SEQ] e aperte os passos."
+      - p: "Use o jeito do grid: toque a nota, segure [btn:SEQ] e aperte os passos (steps)."
       - notetable:
           style: wide
           head: [Toque, Depois SEQ + passos]
@@ -324,7 +324,7 @@ pages:
 
 - title: Laboratório de som
   lead: >-
-    Todo som pode ser torcido até virar outro. Num track de sintetizador, experimente estas páginas.
+    Todo som pode ser torcido até virar outro. Num track de sintetizador (synth), experimente estas páginas.
     Gire os knobs enquanto uma nota toca e **escute**.
   blocks:
   - cards:
@@ -339,7 +339,7 @@ pages:
     - title: "[btn:LFO]: movimento (movement)"
       body: A máquina de wobble do Laboratório de wobble. Aponte para PIT (pitch, a altura do som) na página LFO DEST e vira uma sirene.
     - title: "[btn:FX]: efeitos (effects)"
-      body: DST para crocância, DLY para eco, REV para espaço. Depois vêm as páginas FILTER, SLICER e INSERT.
+      body: DST para crocância, DLY para eco (echo), REV para espaço. Depois vêm as páginas FILTER, SLICER e INSERT.
   - oops:
       title: QUEBREI O SOM
       body: >-

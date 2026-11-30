@@ -77,7 +77,7 @@ pages:
           - ["segure [btn:REC] 2 s", "limpa este track"]
           - ["[btn:HOME]", "volta para a TRACKS"]
           - ["[btn:OCT-] [btn:OCT+]", "oitava (octave) abaixo / acima (os dois: meio)"]
-          - ["[btn:SEQ] na bateria", "o grid (de novo: kit, som)"]
+          - ["[btn:SEQ] na bateria (drums)", "o grid (de novo: kit, som)"]
           - ["[btn:SAVE] na TRACKS", "tela SONG"]
       - h3: Knobs
       - table:
@@ -105,7 +105,7 @@ pages:
           - ["[btn:FX] + tecla", "efeito na hora (punch-in)"]
           - ["[btn:FX] + [knob:KNOB 1]", "filtro de DJ (DJ filter)"]
           - ["[btn:FX] + [knob:KNOB 3]", "duck / pulsar"]
-          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco (reverb / echo throw)"]
+          - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco (throw)"]
           - ["[btn:ARP] + tecla", "rufo (roll) / nota repetida"]
           - ["[btn:SEQ] + tecla", "liga / desliga um passo (step)"]
           - ["[btn:SEQ] + [knob:KNOB 2]", "velocidade dos passos (DIV)"]
@@ -121,8 +121,8 @@ pages:
           - ["[btn:SAVE] + [w:1]–[w:4]", "toca a seção (section) A–D"]
           - ["[btn:SAVE] + [w:5]–[w:8]", "salva a seção A–D"]
           - ["[btn:SAVE] + [w:13]", "modo loop ↔ música (song)"]
-          - ["[btn:SAVE] + [w:14]", "grava a ordem da música (song order)"]
-          - ["qualquer camada + [btn:HOME]", "trava aberta (lock)"]
+          - ["[btn:SAVE] + [w:14]", "grava a ordem (song order)"]
+          - ["qualquer camada (layer) + [btn:HOME]", "trava aberta (lock)"]
 
 - title: "Cola: teclas"
   blocks:

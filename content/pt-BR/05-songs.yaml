@@ -25,7 +25,7 @@ pages:
   - songline: [[A, 4 compassos (bars)], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
   - h3: "O truque: faça o DROP primeiro"
   - p: >-
-      Faça primeiro o seu loop maior e melhor: beat, baixo, acordes, melodia. Depois faça as outras
+      Faça primeiro o seu loop maior e melhor: beat, baixo (bass), acordes (chords), melodia (melody). Depois faça as outras
       seções **tirando coisas**. É muito mais fácil do que começar do nada toda vez.
   - cols:
       left:
@@ -88,7 +88,7 @@ pages:
       - steps:
         - tap: "[btn:PLAY] para **parar**."
         - hold: "[btn:SAVE] + [w:2]. Agora a seção B é o seu loop de trabalho (working loop)."
-        - press: "Mude o que quiser: bateria, baixo, sons, efeitos, andamento."
+        - press: "Mude o que quiser: bateria (drums), baixo (bass), sons, efeitos (effects), andamento (tempo)."
         - hold: "[btn:SAVE] + [w:6] e aperte [w:6] de novo em até 3 segundos. B foi atualizada!"
   - h3: Trocando de loop ao vivo
   - p: >-

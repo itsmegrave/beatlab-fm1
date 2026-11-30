@@ -5,7 +5,7 @@ pages:
   title: Som<br>e efeitos
   sub: Torça, esmague, ecoe, inverta. Faça um som que ninguém mais tem.
   learn:
-  - Usar 27 efeitos instantâneos (punch-in effects) com o beat tocando
+  - Usar 27 efeitos instantâneos (instant effects) com o beat tocando
   - Mexer no filtro (filter) como um DJ
   - Pôr eco (echo) e reverb
   - Usar o mute e o solo e fazer um drop
@@ -59,7 +59,7 @@ pages:
           title: BANHO DE EFEITO (THROWS)
           body: >-
             Segure [btn:FX] + [btn:OCT-]: tudo fica afogado em **reverb** enquanto você segura.
-            [btn:FX] + [btn:OCT+]: um **eco** (echo) gigante. Use no último tempo antes do drop.
+            [btn:FX] + [btn:OCT+]: um **eco** (echo) gigante. Use no último tempo (beat) antes do drop.
       right:
       - mission:
           title: DJ
@@ -77,11 +77,11 @@ pages:
       - panel: {view: top, screen: fx-page, marks: ["1 ALGORITHM turn", "2 FX tap", "3 K3 turn", "4 K4 turn"]}
       right:
       - steps:
-        - turn: "[knob:ALGORITHM]: escolha um track de sintetizador (1, 2 ou 3)."
+        - turn: "[knob:ALGORITHM]: escolha um track de sintetizador (synth): 1, 2 ou 3."
         - tap: "[btn:FX]. A página FX abre."
         - turn: "[knob:KNOB 3] **DLY**: mais eco."
         - turn: "[knob:KNOB 4] **REV**: mais reverb."
-      - p: "[knob:KNOB 1] DST põe **distorção** (distortion), que fica crocante!. [knob:KNOB 2] CHO põe chorus (largo e brilhante)."
+      - p: "[knob:KNOB 1] DST põe **distorção** (distortion), que fica crocante! [knob:KNOB 2] CHO põe chorus (largo e brilhante)."
   - tip:
       title: MAIS PÁGINAS DE EFEITO
       body: >-
@@ -102,7 +102,7 @@ pages:
   - cols:
       ratio: w45
       left:
-      - screen: {img: mix-layer, width: 60mm, caption: "A camada MIX: a primeira linha muta, a segunda põe em solo."}
+      - screen: {img: mix-layer, width: 60mm, caption: "A camada (layer) MIX: a primeira linha muta, a segunda põe em solo."}
       right:
       - table:
           style: mini big
@@ -115,7 +115,7 @@ pages:
   - h3: Como fazer um DROP
   - steps:
     - hold: "[btn:GLO] e mute a bateria (drums), na [w:4], e o baixo (bass), na [w:1]. Só os acordes (chords) ou a melodia (melody) continuam."
-    - hold: "[btn:FX] e gire [knob:KNOB 1] devagar para a direita durante alguns compassos. Suspense…"
+    - hold: "[btn:FX] e gire [knob:KNOB 1] devagar para a direita durante alguns compassos (bars). Suspense…"
     - hold: "No último tempo (beat): [btn:FX] + [btn:OCT-] para um banho de reverb (reverb throw)."
     - press: "Bem no **1**: volte o filtro (filter) para o meio e desmute a bateria e o baixo. **DROP!**"
   - mission:
