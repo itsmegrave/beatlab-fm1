@@ -77,7 +77,7 @@ pages:
       right:
       - oops:
           title: FAÇA ISSO EM CADA TRACK
-          body: Repita o passo (step) 4 nos tracks 1, 2 e 3. Antes, escolha o track com [knob:ALGORITHM].
+          body: Repita o passo 4 nos tracks 1, 2 e 3. Antes, escolha o track com [knob:ALGORITHM].
 
 - title: Grave uma linha de baixo
   lead: Seu beat toca e você toca o baixo por cima. Igual a uma banda de verdade.
@@ -98,7 +98,7 @@ pages:
       - oops:
           title: NÃO GOSTOU?
           body: >-
-            Segure [btn:EDIT] + [btn:OCT-] para desfazer (undo) e tente de novo. Ou segure [btn:REC] por
+            Segure [btn:EDIT] + [btn:OCT-] para desfazer e tente de novo. Ou segure [btn:REC] por
             2 segundos para apagar o track 1 inteiro.
   - h3: "Ou: ponha as notas no grid"
   - p: "Mais fácil para linhas de baixo rápidas e saltitantes:"
@@ -106,14 +106,14 @@ pages:
       small: true
       items:
       - press: Toque uma vez a nota que você quer, por exemplo [w:5].
-      - hold: "[btn:SEQ]. Agora as teclas brancas voltam a ser passos (steps), igual ao grid da bateria."
+      - hold: "[btn:SEQ]. Agora as teclas brancas voltam a ser passos, igual ao grid da bateria."
       - press: Aperte os passos onde essa nota deve tocar. Solte o SEQ.
       - say: Toque outra nota, segure o SEQ de novo e ponha os passos dela. Repita!
 
 - title: Receitas de linha de baixo
   lead: >-
     Use as **teclas mágicas** (key C, escala MIN, teclas WHITE). Depois use o jeito do grid: toque
-    a tecla, segure [btn:SEQ] e aperte os passos (steps).
+    a tecla, segure [btn:SEQ] e aperte os passos.
   blocks:
   - cols3:
     - - brec:
@@ -251,7 +251,7 @@ pages:
       - steps:
         - hold: >-
             No track **2** (com os acordes ligados), segure [btn:SEQ] e gire [knob:KNOB 2] (DIV)
-            até [scr:1/4]. Cada passo (step) agora dura um tempo inteiro, então 16 passos = 4 compassos.
+            até [scr:1/4]. Cada passo agora dura um tempo inteiro, então 16 passos = 4 compassos.
         - press: Solte. Aperte [w:5] (o acorde de Dó menor) uma vez.
         - hold: "[btn:SEQ] e aperte os passos [w:1] [w:2] [w:3] [w:4]. Solte."
         - press: "Aperte [w:10]. Segure [btn:SEQ] e aperte os passos [w:5] [w:6] [w:7] [w:8]."
@@ -288,7 +288,7 @@ pages:
       ratio: w55
       left:
       - h3: Uma melodia-chiclete para começar
-      - p: "Use o jeito do grid: toque a nota, segure [btn:SEQ] e aperte os passos (steps)."
+      - p: "Use o jeito do grid: toque a nota, segure [btn:SEQ] e aperte os passos."
       - notetable:
           style: wide
           head: [Toque, Depois SEQ + passos]

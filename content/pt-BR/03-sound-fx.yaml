@@ -10,7 +10,7 @@ pages:
   - Pôr eco (echo) e reverb
   - Usar o mute e o solo e fazer um drop
 
-- title: Efeitos na hora (punch-in)
+- title: Efeitos na hora
   lead: >-
     Segure [btn:FX] e cada tecla vira um **efeito**, que só dura enquanto você segura a tecla.
     Soltou, volta ao normal. Nada fica gravado, então não tem como estragar nada!
@@ -46,7 +46,7 @@ pages:
           marks: ["1 FX hold", "2 K1 turn", "3 K2 turn", "4 K3 turn", "5 K4 turn"]
       right:
       - steps:
-        - hold: "[btn:FX] (ou trave, lock: segure [btn:FX] e toque [btn:HOME])."
+        - hold: "[btn:FX] (ou trave: segure [btn:FX] e toque [btn:HOME])."
         - turn: >-
             [knob:KNOB 1] **FILTER**. Para a esquerda = abafado, como debaixo d'água. Para a direita
             = fininho, como num radinho. No meio = desligado. Gire devagar para criar suspense!
@@ -96,7 +96,7 @@ pages:
 
 - title: O mixer e o DROP
   lead: >-
-    Segure [btn:GLO] para abrir o **mixer**. Mutar e desmutar (mute) tracks é como DJs e produtores
+    Segure [btn:GLO] para abrir o **mixer**. Mutar e desmutar tracks é como DJs e produtores
     deixam a música empolgante.
   blocks:
   - cols:

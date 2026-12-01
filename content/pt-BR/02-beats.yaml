@@ -7,7 +7,7 @@ pages:
   learn:
   - Conhecer os 16 sons de bateria
   - Gravar um beat tocando ao vivo
-  - Montar beats no **grid**, passo (step) a passo
+  - Montar beats no **grid**, passo a passo
   - Fazer techno, dubstep, drum & bass e um amen break
   - Consertar erros e começar de novo
 
@@ -91,7 +91,7 @@ pages:
           items:
           - hold: "[btn:ARP] e segure o chimbal [w:5]. Um rufo de chimbal **trrrrrrr** na hora, certinho no tempo."
           - turn: Ainda segurando [btn:ARP]? Gire [knob:KNOB 1] para deixar o rufo mais rápido ou mais lento.
-      - note: Faça os passos (steps) 5 e 6 enquanto grava e o rufo também fica gravado.
+      - note: Faça os passos 5 e 6 enquanto grava e o rufo também fica gravado.
       right:
       - panel:
           screen: tracks-rec
@@ -99,7 +99,7 @@ pages:
       - tip:
           title: BATIDAS LEVES E FORTES
           body: >-
-            Segure [btn:OCT-] enquanto bate para fazer notas fantasma (ghost notes), batidas baixinhas. Segure
+            Segure [btn:OCT-] enquanto bate para fazer notas fantasma (batidas baixinhas). Segure
             [btn:OCT+] para batidas FORTES. Bateristas de verdade misturam batidas leves e fortes.
             É isso que dá **groove** ao beat.
   - mission:
@@ -113,13 +113,13 @@ pages:
   lead: Todo mundo erra gravando. Produtores profissionais erram o dia inteiro. Veja como consertar.
   blocks:
   - fixes:
-    - title: DESFAÇA (UNDO) A ÚLTIMA COISA
+    - title: DESFAÇA A ÚLTIMA COISA
       panel: {marks: ["1 EDIT hold", "2 OCT- press"], view: top, tags: true}
       body: |
         Segure [btn:EDIT], aperte [btn:OCT-]. A última coisa que você fez sumiu.<br>Mudou de ideia?
-        Segure [btn:EDIT], aperte [btn:OCT+] para **refazer** (redo).
+        Segure [btn:EDIT], aperte [btn:OCT+] para **refazer**.
 
-        *O desfazer só volta **um** passo (step), então desfaça na hora.*
+        *O desfazer só volta **um** passo, então desfaça na hora.*
     - title: APAGUE UM SOM DE BATERIA
       panel: {marks: ["1 EDIT hold", "2 W5 press @382,600"], tags: true}
       body: |
@@ -146,7 +146,7 @@ pages:
 - title: O grid
   lead: >-
     Gravar é divertido. Mas é no **grid** que você monta beats PERFEITOS. Um compasso de música é
-    dividido em **16 passos** (steps), e as 16 teclas brancas SÃO esses passos.
+    dividido em **16 passos**, e as 16 teclas brancas SÃO esses passos.
   blocks:
   - cols:
       ratio: w45
@@ -191,7 +191,7 @@ pages:
   - h3: Como ler as receitas
   - p: >-
       As próximas páginas têm receitas de beat. Cada linha é uma peça de bateria. Os quadrados
-      coloridos são os passos (steps) para ligar. O número dentro do quadrado é a tecla branca que você aperta.
+      coloridos são os passos para ligar. O número dentro do quadrado é a tecla branca que você aperta.
   - grid: [[KICK, [1, 5, 9, 13]]]
   - p: >-
       Então esta linha quer dizer: aperte [b:1] para escolher KICK e depois aperte [w:1] [w:5] [w:9] [w:13].
@@ -211,7 +211,7 @@ pages:
     No techno, o bumbo bate em todos os tempos: **TUM TUM TUM TUM**. O chimbal aberto entre um
     bumbo e outro faz o beat ir **tum-TSS tum-TSS**.
   level_up: >-
-    Ponha um **SHAKER** ([b:10]) em todos os passos (steps), de 1 a 16. Mais tarde, quando tiver baixo ou
+    Ponha um **SHAKER** ([b:10]) em todos os passos, de 1 a 16. Mais tarde, quando tiver baixo ou
     acordes (Parte 4), segure [btn:FX] e gire [knob:KNOB 3] (DUCK) para os sintetizadores pulsarem
     junto com o bumbo, igual música de balada.
   mission:
@@ -233,7 +233,7 @@ pages:
   - [OPEN HAT, [16]]
   vibe: >-
     O dubstep é rápido (140), mas **parece** lento, porque a caixa só bate uma vez por compasso,
-    bem no meio, no passo (step) 9. Todo esse espaço vazio é onde entra o baixo wobble gigante (Parte 4).
+    bem no meio, no passo 9. Todo esse espaço vazio é onde entra o baixo wobble gigante (Parte 4).
   level_up: >-
     Ponha um segundo bumbo no passo **8** ou **12** para dar balanço. Coloque também uma palma, CLAP ([b:4]),
     no passo 9, para a caixa e a palma baterem juntas. O TÁ fica muito maior.
@@ -265,7 +265,7 @@ pages:
     items:
     - Monte o two-step a 174.
     - Diminua para 140 e depois acelere para 180. Onde fica melhor?
-    - Ponha um bumbo fantasma (GHOST) no passo (step) 14.
+    - Ponha um bumbo fantasma (leve) no passo 14.
 
 - class: rec
   blocks:
@@ -289,12 +289,12 @@ pages:
       ratio: w55
       left:
       - h3: Fazendo as caixas leves
-      - p: "As caixas clarinhas (8, 10, 16) são **notas fantasma** (ghost notes): batidinhas bem baixas. No grid:"
+      - p: "As caixas clarinhas (8, 10, 16) são **notas fantasma**: batidinhas bem baixas. No grid:"
       - steps:
           small: true
           items:
           - turn: "[knob:KNOB 1] até [scr:SNARE]."
-          - turn: "[knob:KNOB 2] até o passo (step) **8**."
+          - turn: "[knob:KNOB 2] até o passo **8**."
           - turn: "[knob:KNOB 4] (LEVEL) até [scr:SOFT] ou [scr:GHOST]."
           - say: Faça o mesmo nos passos 10 e 16.
       right:
@@ -329,7 +329,7 @@ pages:
       - [KICK, [1, 7, 11]]
       - [CLAP, [9]]
       - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
-      note: "No trap, o chimbal é feito de rufos: grave um rufo com o ARP ([btn:ARP] + [w:5]) nos passos (steps) 13–16."
+      note: "No trap, o chimbal é feito de rufos: grave um rufo com o ARP ([btn:ARP] + [w:5]) nos passos 13–16."
   - minirec:
       title: BREAKBEAT
       bpm: 132
@@ -354,7 +354,7 @@ pages:
         fica gingado. O hip hop adora. O techno normalmente não.
     - title: Desloque o beat
       body: >-
-        Segure [btn:EDIT] e gire [knob:KNOB 1]. Todas as batidas andam um passo (step) para a frente ou
+        Segure [btn:EDIT] e gire [knob:KNOB 1]. Todas as batidas andam um passo para a frente ou
         para trás. Parece um beat totalmente novo!
     - title: Viradas
       body: >-
