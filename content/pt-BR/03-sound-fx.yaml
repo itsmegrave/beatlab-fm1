@@ -6,8 +6,8 @@ pages:
   sub: Torça, esmague, ecoe, inverta. Faça um som que ninguém mais tem.
   learn:
   - Usar 27 efeitos instantâneos com o beat tocando
-  - Mexer no filtro como um DJ
-  - Pôr eco e reverb
+  - Mexer no filtro (filter) como um DJ
+  - Pôr eco (echo) e reverb
   - Usar o mute e o solo e fazer um drop
 
 - title: Efeitos na hora
@@ -59,16 +59,16 @@ pages:
           title: BANHO DE EFEITO
           body: >-
             Segure [btn:FX] + [btn:OCT-]: tudo fica afogado em **reverb** enquanto você segura.
-            [btn:FX] + [btn:OCT+]: um **eco** gigante. Use no último tempo antes do drop.
+            [btn:FX] + [btn:OCT+]: um **eco** (echo) gigante. Use no último tempo antes do drop.
       right:
       - mission:
           title: DJ
           items:
-          - Gire o filtro da esquerda até o meio durante 4 compassos.
+          - Gire o filtro (filter) da esquerda até o meio durante 4 compassos.
           - Faça um tape stop no fim de um compasso.
           - Corte o grave e traga ele de volta no 1.
 
-- title: Eco e reverb
+- title: Eco (echo) e reverb
   lead: "O reverb faz o som parecer que está numa sala enorme. O eco (delay) repete o som: ei… ei… ei…"
   blocks:
   - cols:
@@ -117,7 +117,7 @@ pages:
     - hold: "[btn:GLO] e mute a bateria ([w:4]) e o baixo ([w:1]). Só os acordes ou a melodia continuam."
     - hold: "[btn:FX] e gire [knob:KNOB 1] devagar para a direita durante alguns compassos. Suspense…"
     - hold: "No último tempo: [btn:FX] + [btn:OCT-] para um banho de reverb."
-    - press: "Bem no **1**: volte o filtro para o meio e desmute a bateria e o baixo. **DROP!**"
+    - press: "Bem no **1**: volte o filtro (filter) para o meio e desmute a bateria e o baixo. **DROP!**"
   - mission:
       title: Solta o drop
       items:

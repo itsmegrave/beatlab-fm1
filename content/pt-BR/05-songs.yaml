@@ -18,7 +18,7 @@ pages:
   blocks:
   - sections:
     - {letter: A, name: INTRO, hint: só bateria e acordes}
-    - {letter: B, name: BUILD, hint: "entra o baixo, abre o filtro"}
+    - {letter: B, name: BUILD, hint: "entra o baixo, abre o filtro (filter)"}
     - {letter: C, name: DROP, hint: tudo!}
     - {letter: D, name: BREAK, hint: "sem bateria, de boa"}
   - h3: "Aí uma música pode ser assim:"

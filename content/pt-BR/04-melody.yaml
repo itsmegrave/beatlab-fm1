@@ -36,7 +36,7 @@ pages:
       - tip:
           title: FAVORITOS
           body: >-
-            Achou um som que você adorou? Marque como **favorito** para ele aparecer primeiro na
+            Achou um som que você adorou? Marque como **favorito** (FAV) para ele aparecer primeiro na
             lista: toque [btn:GLO], toque [btn:SAVE], gire [knob:SELECT] até a tela mostrar
             [scr:PRESETS] e então gire [knob:KNOB 4] para a direita. [scr:FAV ADDED]!
   - oops:
@@ -303,7 +303,7 @@ pages:
           Fica ótima com [scr:GLASS BELL], [scr:FM PLUCK] ou [scr:KALIMBA] e um pouco de eco
           (DLY na página FX).
       right:
-      - h3: O arpejador
+      - h3: O arpejador (ARP)
       - p: "Um **arp** toca as notas de um acorde uma de cada vez: da-da-da-da-da. Trance na hora!"
       - steps:
           small: true
@@ -339,7 +339,7 @@ pages:
     - title: "[btn:LFO]: movimento"
       body: A máquina de wobble do Laboratório de wobble. Aponte para PIT (altura) na página LFO DEST e vira uma sirene.
     - title: "[btn:FX]: efeitos"
-      body: DST para crocância, DLY para eco, REV para espaço. Depois vêm as páginas FILTER, SLICER e INSERT.
+      body: DST para crocância, DLY para eco (echo), REV para espaço. Depois vêm as páginas FILTER, SLICER e INSERT.
   - oops:
       title: QUEBREI O SOM
       body: >-
