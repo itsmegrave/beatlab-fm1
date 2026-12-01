@@ -64,7 +64,7 @@ pages:
       - mission:
           title: DJ
           items:
-          - Gire o filtro (filter) da esquerda até o meio durante 4 compassos (bars).
+          - Gire o filtro (filter) da esquerda até o meio durante 4 compassos.
           - Faça um tape stop no fim de um compasso.
           - Corte o grave e traga ele de volta no 1.
 
@@ -110,12 +110,12 @@ pages:
           - ["[btn:GLO] + [w:1]–[w:4]", "**Muta** o track 1–4"]
           - ["[btn:GLO] + [w:5]–[w:8]", "**Solo** no track 1–4 (só ele toca)"]
           - ["[btn:GLO] + [knob:KNOB 1]–[knob:KNOB 4]", "**Volume** do track 1–4"]
-          - ["[btn:GLO] + [w:9]", "**Virada** (fill) de bateria"]
+          - ["[btn:GLO] + [w:9]", "**Virada** de bateria"]
           - ["[btn:GLO] + [w:16]", "**Tap** tempo"]
   - h3: Como fazer um DROP
   - steps:
-    - hold: "[btn:GLO] e mute a bateria ([w:4]) e o baixo ([w:1]). Só os acordes (chords) ou a melodia continuam."
-    - hold: "[btn:FX] e gire [knob:KNOB 1] devagar para a direita durante alguns compassos (bars). Suspense…"
+    - hold: "[btn:GLO] e mute a bateria ([w:4]) e o baixo ([w:1]). Só os acordes ou a melodia continuam."
+    - hold: "[btn:FX] e gire [knob:KNOB 1] devagar para a direita durante alguns compassos. Suspense…"
     - hold: "No último tempo: [btn:FX] + [btn:OCT-] para um banho de reverb."
     - press: "Bem no **1**: volte o filtro (filter) para o meio e desmute a bateria e o baixo. **DROP!**"
   - mission:

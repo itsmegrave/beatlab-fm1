@@ -3,7 +3,7 @@ pages:
 
 - layout: opener
   title: Melodia
-  sub: Linhas de baixo, acordes (chords) e melodias. É aqui que o beat vira MÚSICA.
+  sub: Linhas de baixo, acordes e melodias. É aqui que o beat vira MÚSICA.
   learn:
   - Escolher sons de baixo, de acorde e de lead
   - Usar as teclas mágicas para toda nota combinar
@@ -13,7 +13,7 @@ pages:
 
 - title: Sons de sintetizador
   lead: >-
-    Os tracks 1, 2 e 3 são sintetizadores. Um bom jeito de usar: **1 = baixo**, **2 = acordes** (chords),
+    Os tracks 1, 2 e 3 são sintetizadores. Um bom jeito de usar: **1 = baixo**, **2 = acordes**,
     **3 = melodia**.
   blocks:
   - soundtab:
@@ -146,7 +146,7 @@ pages:
           title: DRUM & BASS
           colour: blue
           meta: "[scr:REESE] · 174"
-          intro: "Notas longas que rosnam. Grave ao vivo, uma a cada um ou dois compassos (bars):"
+          intro: "Notas longas que rosnam. Grave ao vivo, uma a cada um ou dois compassos:"
           table:
             head: [Segure, Durante]
             rows:
@@ -156,7 +156,7 @@ pages:
             - [2, 1 compasso]
           after: >-
             Esta tem 4 compassos. Pare a música, escolha o track 1, toque [btn:REC], gire [knob:KNOB 2]
-            até **4** (e [knob:KNOB 3] até [scr:COUNT]) e toque [btn:PLAY] para a contagem (count-in).
+            até **4** (e [knob:KNOB 3] até [scr:COUNT]) e toque [btn:PLAY] para a contagem.
   - tip:
       title: CRIE A SUA
       body: >-
@@ -200,7 +200,7 @@ pages:
       - tip:
           title: QUALQUER SOM PODE WOBBLAR
           body: >-
-            Experimente o LFO num pad ou num acorde (chord). Ajuste o FLT no LFO DEST e deixe bem lento.
+            Experimente o LFO num pad ou num acorde. Ajuste o FLT no LFO DEST e deixe bem lento.
             Parece que o som está respirando.
   - mission:
       title: Wobble
@@ -208,7 +208,7 @@ pages:
       - "Faça um wobble que muda de velocidade: 1/8 um pouco, depois 1/16."
       - Faça um pad respirar devagar.
 
-- title: Acordes (chords) com um dedo
+- title: Acordes com um dedo
   lead: >-
     Um **acorde** é um grupo de notas tocadas juntas. Normalmente isso precisa de vários dedos. No
     FM-1, precisa de **um**.
@@ -224,9 +224,9 @@ pages:
         - turn: "[knob:KNOB 1] (CHORD) até [scr:TRIAD]. Solte o SEL."
         - press: >-
             Aperte [w:5]. Um acorde inteiro! Cada tecla branca toca um acorde diferente, e todos
-            combinam com o seu tom (key).
+            combinam com o seu tom.
   - h3: A progressão "épica"
-  - p: "Toque estes acordes um depois do outro, um compasso (bar) cada. Muita música de pista usa essa sequência:"
+  - p: "Toque estes acordes um depois do outro, um compasso cada. Muita música de pista usa essa sequência:"
   - prog: [[5, Dó menor], [10, Lá♭], [8, Fá menor], [9, Sol menor]]
   - cols:
       left:
@@ -240,10 +240,10 @@ pages:
           title: A MÁGICA DAS TECLAS PRETAS
           body: >-
             Com os acordes ligados, **segure uma tecla preta** enquanto aperta uma branca. O acorde
-            muda: [b:1] troca maior por menor, [b:2] acrescenta uma sétima (7TH). Experimente!
+            muda: [b:1] troca maior por menor, [b:2] acrescenta uma sétima. Experimente!
 
-- title: Acordes (chords) pulsando
-  lead: Vamos pôr a progressão épica no track 2 como um **loop de 4 compassos** (bars) que pulsa em cada tempo.
+- title: Acordes pulsando
+  lead: Vamos pôr a progressão épica no track 2 como um **loop de 4 compassos** que pulsa em cada tempo.
   blocks:
   - cols:
       ratio: w55
@@ -282,7 +282,7 @@ pages:
 - title: Crie uma melodia
   lead: >-
     A melodia é aquela parte que as pessoas ficam cantarolando no caminho de casa. Use o track 3
-    (amarelo), com as **teclas mágicas** ligadas e o modo de acorde (chord) **desligado**.
+    (amarelo), com as **teclas mágicas** ligadas e o modo de acorde **desligado**.
   blocks:
   - cols:
       ratio: w55

@@ -33,7 +33,7 @@ pages:
       - h3: Knobs (os redondos)
       - text: |
           [knob:MASTER] é o **volume**. [knob:ALGORITHM] escolhe qual **track** você está tocando.
-          [knob:PRESETS] escolhe o **som**. [knob:SELECT] muda o **andamento** (tempo), a velocidade da música.
+          [knob:PRESETS] escolhe o **som**. [knob:SELECT] muda o **andamento** (a velocidade da música).
 
           [knob:KNOB 1] a [knob:KNOB 4] mudam o que estiver escrito nos quatro mostradores pequenos
           embaixo da tela. A função deles muda em cada tela!
@@ -100,7 +100,7 @@ pages:
   blocks:
   - tracks:
     - {name: AZUL, kind: um sintetizador, hint: ótimo para baixo}
-    - {name: VERDE, kind: um sintetizador, hint: ótimo para acordes (chords)}
+    - {name: VERDE, kind: um sintetizador, hint: ótimo para acordes}
     - {name: AMARELO, kind: um sintetizador, hint: ótimo para melodia}
     - {name: LARANJA, kind: a bateria!, hint: 16 sons de bateria}
   - cols:
@@ -183,7 +183,7 @@ pages:
       - tip:
           title: O TRUQUE DE SEGURAR UMA TECLA
           body: >-
-            No track da bateria, segure [btn:OCT-] enquanto bate numa peça para uma batida **leve** (SOFT).
+            No track da bateria, segure [btn:OCT-] enquanto bate numa peça para uma batida **leve**.
             Segure [btn:OCT+] para uma batida **FORTE**.
   - mission:
       title: Caça aos sons

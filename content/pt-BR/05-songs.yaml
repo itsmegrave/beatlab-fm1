@@ -17,12 +17,12 @@ pages:
     **seções** (sections): **A**, **B**, **C** e **D**.
   blocks:
   - sections:
-    - {letter: A, name: INTRO, hint: só bateria e acordes (chords)}
+    - {letter: A, name: INTRO, hint: só bateria e acordes}
     - {letter: B, name: BUILD, hint: "entra o baixo, abre o filtro (filter)"}
     - {letter: C, name: DROP, hint: tudo!}
     - {letter: D, name: BREAK, hint: "sem bateria, de boa"}
   - h3: "Aí uma música pode ser assim:"
-  - songline: [[A, 4 compassos (bars)], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
+  - songline: [[A, 4 compassos], [B, "4"], [C, "8"], [D, "4"], [B, "4"], [C, "8"]]
   - h3: "O truque: faça o DROP primeiro"
   - p: >-
       Faça primeiro o seu loop maior e melhor: beat, baixo, acordes, melodia. Depois faça as outras
@@ -88,12 +88,12 @@ pages:
       - steps:
         - tap: "[btn:PLAY] para **parar**."
         - hold: "[btn:SAVE] + [w:2]. Agora a seção B é o seu loop de trabalho."
-        - press: "Mude o que quiser: bateria, baixo, sons, efeitos, andamento (tempo)."
+        - press: "Mude o que quiser: bateria, baixo, sons, efeitos, andamento."
         - hold: "[btn:SAVE] + [w:6] e aperte [w:6] de novo em até 3 segundos. B foi atualizada!"
   - h3: Trocando de loop ao vivo
   - p: >-
       Com a música tocando, [btn:SAVE] + [w:1]–[w:4] pula para outra seção. O FM-1 espera o fim do
-      compasso (bar), então sempre fica no tempo. É assim que você **apresenta** uma música ao vivo.
+      compasso, então sempre fica no tempo. É assim que você **apresenta** uma música ao vivo.
   - tip:
       title: SEQUÊNCIA RÁPIDA
       body: >-
@@ -118,7 +118,7 @@ pages:
               small: true
               items:
               - tap: "[btn:PLAY] na sua música."
-              - hold: "[btn:SAVE] + [w:14]. A partir do próximo compasso (bar), o FM-1 anota tudo o que você toca."
+              - hold: "[btn:SAVE] + [w:14]. A partir do próximo compasso, o FM-1 anota tudo o que você toca."
               - hold: "Troque de seção (section) com [btn:SAVE] + [w:1]–[w:4] quando quiser."
               - tap: "[btn:PLAY] para parar. Sua música está salva."
       right:
@@ -187,7 +187,7 @@ pages:
     - "Som do baixo (1):"
     - "Som dos acordes (2):"
     - "Som da melodia (3):"
-  - h3: "Ordem da música: escreva uma seção (section) e os compassos (bars) em cada quadro"
+  - h3: "Ordem da música: escreva uma seção (section) e os compassos em cada quadro"
   - slots: {count: 8, label: compassos}
   - mission:
       title: A grandona

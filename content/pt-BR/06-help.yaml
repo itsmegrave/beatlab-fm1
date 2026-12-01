@@ -10,7 +10,7 @@ pages:
       - ["Está tudo confuso e me perdi em alguma tela", "Toque [btn:HOME]. Você volta para a tela TRACKS. Sempre funciona."]
       - ["Não sai som nenhum", "Aumente o [knob:MASTER]. Segure [btn:GLO] e confira se nada está mutado (mute). O quadradinho MUTE de um track mutado fica cinza-escuro: aperte a tecla dele para ele acender colorido. Tem fone ligado?"]
       - ["As teclas fazem coisas estranhas, um botão está piscando", "Tem uma camada travada (lock). Toque [btn:HOME] para destravar."]
-      - ["As teclas pretas não fazem som", "Os acordes (chords) ou as teclas mágicas estão ligados. Segure [btn:SEL]: [knob:KNOB 1] em [scr:OFF] e [knob:KNOB 3] em [scr:OFF]. (Ou foi você que ajustou assim. Aí está tudo certo!)"]
+      - ["As teclas pretas não fazem som", "Os acordes ou as teclas mágicas estão ligados. Segure [btn:SEL]: [knob:KNOB 1] em [scr:OFF] e [knob:KNOB 3] em [scr:OFF]. (Ou foi você que ajustou assim. Aí está tudo certo!)"]
       - ["Uma tecla toca um acorde inteiro", "O modo de acorde está ligado: segure [btn:SEL], [knob:KNOB 1] em [scr:OFF]. Ou é um som de STAB."]
       - ["Gravei uma coisa horrível", "[btn:EDIT] + [btn:OCT-] = desfazer (undo). Ou segure [btn:REC] por 2 segundos para limpar o track."]
       - ["Está gravando e eu não quero", "A luz do REC está acesa. Toque [btn:REC] para parar de gravar."]
@@ -76,7 +76,7 @@ pages:
           - ["[btn:REC]", "grava agora / para de gravar"]
           - ["segure [btn:REC] 2 s", "limpa este track"]
           - ["[btn:HOME]", "volta para a TRACKS"]
-          - ["[btn:OCT-] [btn:OCT+]", "oitava (octave) abaixo / acima; os dois: meio"]
+          - ["[btn:OCT-] [btn:OCT+]", "oitava abaixo / acima (os dois: meio)"]
           - ["[btn:SEQ] na bateria", "o grid (de novo: kit, som)"]
           - ["[btn:SAVE] na TRACKS", "tela SONG"]
       - h3: Knobs
@@ -85,7 +85,7 @@ pages:
           rows:
           - ["[knob:ALGORITHM]", "escolhe o track 1–4"]
           - ["[knob:PRESETS]", "som / kit de bateria"]
-          - ["[knob:SELECT]", "andamento (tempo) na TRACKS"]
+          - ["[knob:SELECT]", "andamento na TRACKS"]
           - ["[knob:MASTER]", "volume"]
           - ["[knob:KNOB 1] na TRACKS", "swing"]
           - ["[knob:KNOB 2] na TRACKS", "volume do track"]
@@ -106,17 +106,17 @@ pages:
           - ["[btn:FX] + [knob:KNOB 1]", "filtro (filter) de DJ"]
           - ["[btn:FX] + [knob:KNOB 3]", "duck / pulsar"]
           - ["[btn:FX] + [btn:OCT-] / [btn:OCT+]", "banho de reverb / eco (echo)"]
-          - ["[btn:ARP] + tecla", "rufo (roll) / nota repetida"]
+          - ["[btn:ARP] + tecla", "rufo / nota repetida"]
           - ["[btn:SEQ] + tecla", "liga / desliga um passo (step)"]
           - ["[btn:SEQ] + [knob:KNOB 2]", "velocidade dos passos (DIV)"]
           - ["[btn:SEQ] + [knob:KNOB 4]", "quantos passos"]
-          - ["[btn:SEL] + tecla", "tom (key) da música"]
-          - ["[btn:SEL] + [knob:KNOB 1]", "acordes (chords)"]
-          - ["[btn:SEL] + [knob:KNOB 2]", "escala (scale)"]
+          - ["[btn:SEL] + tecla", "tom da música"]
+          - ["[btn:SEL] + [knob:KNOB 1]", "acordes"]
+          - ["[btn:SEL] + [knob:KNOB 2]", "escala"]
           - ["[btn:SEL] + [knob:KNOB 3]", "teclas mágicas (WHITE)"]
           - ["[btn:GLO] + [w:1]–[w:4]", "mutar (mute)"]
           - ["[btn:GLO] + [w:5]–[w:8]", "solo"]
-          - ["[btn:GLO] + [w:9]", "virada (fill)"]
+          - ["[btn:GLO] + [w:9]", "virada"]
           - ["[btn:GLO] + [w:16]", "tap tempo"]
           - ["[btn:SAVE] + [w:1]–[w:4]", "toca a seção (section) A–D"]
           - ["[btn:SAVE] + [w:5]–[w:8]", "salva a seção A–D"]
@@ -131,9 +131,9 @@ pages:
   - note: Rótulos em cima das teclas pretas = qual peça elas escolhem no grid.
   - h3: Efeitos na hora (punch-in), segurando FX
   - fxkeys: true
-  - h3: Andamentos (tempos)
+  - h3: Andamentos
   - tempos: [[Hip hop, 85–95], [House, 120–126], [Techno, 125–135], [Dubstep, "140"], [Trap, "140"], [Drum & bass, 170–176]]
   - h3: Teclas mágicas (key C, MIN, WHITE)
   - p: >-
-      [w:5] e [w:12] = notas de casa. Acordes (chords): [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
+      [w:5] e [w:12] = notas de casa. Acordes: [w:5] Cm · [w:6] D° · [w:7] E♭ · [w:8] Fm ·
       [w:9] Gm · [w:10] A♭ · [w:11] B♭

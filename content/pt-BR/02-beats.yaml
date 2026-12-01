@@ -35,10 +35,10 @@ pages:
           - [House, "[scr:HOUSE] [scr:D.HOUSE]"]
           - [Esquisito, "[scr:GLITCH] [scr:CHIP] [scr:INDUSTR]"]
 
-- title: Grave um beat com metrônomo (click)
+- title: Grave um beat (com metrônomo)
   lead: >-
     Você toca, o FM-1 grava e depois repete sem parar, para sempre. Vamos ajustar para ter uma
-    **contagem** (count-in) antes de começar.
+    **contagem** antes de começar.
   blocks:
   - cols:
       ratio: w55
@@ -49,10 +49,10 @@ pages:
       right:
       - steps:
         - turn: "[knob:ALGORITHM] até o track **4** (bateria)."
-        - turn: "[knob:SELECT] muda o andamento (tempo). Comece com **100**. Devagar é mais fácil."
+        - turn: "[knob:SELECT] muda o andamento. Comece com **100**. Devagar é mais fácil."
         - tap: "[btn:REC]. A tela mostra [scr:REC READY] e a luz do REC pisca."
         - turn: "[knob:KNOB 1] até [scr:TEMPO]. <small>(Só aparece num loop novinho e vazio.)</small>"
-        - turn: "[knob:KNOB 2] até **1** compasso (bar)."
+        - turn: "[knob:KNOB 2] até **1** compasso."
         - turn: "[knob:KNOB 3] até [scr:COUNT]."
         - tap: "[btn:PLAY]. Você ouve 4 cliques: **4, 3, 2, 1**… e VAI! Toque seu beat."
         - tap: "[btn:REC] quando terminar. Seu beat continua em loop. [btn:PLAY] faz ele parar."
@@ -85,7 +85,7 @@ pages:
         - tap: "[btn:REC]. A gravação começa na hora (a luz do REC fica acesa)."
         - press: Toque mais peças de bateria. Uma palma nos tempos 2 e 4? Um prato de ataque no começo?
         - tap: "[btn:REC] de novo para parar de gravar. O beat continua tocando."
-      - h3: Rufos (rolls)!
+      - h3: Rufos!
       - steps:
           start: 5
           items:
@@ -145,7 +145,7 @@ pages:
 
 - title: O grid
   lead: >-
-    Gravar é divertido. Mas é no **grid** que você monta beats PERFEITOS. Um compasso (bar) de música é
+    Gravar é divertido. Mas é no **grid** que você monta beats PERFEITOS. Um compasso de música é
     dividido em **16 passos** (steps), e as 16 teclas brancas SÃO esses passos.
   blocks:
   - cols:
@@ -195,7 +195,7 @@ pages:
   - grid: [[KICK, [1, 5, 9, 13]]]
   - p: >-
       Então esta linha quer dizer: aperte [b:1] para escolher KICK e depois aperte [w:1] [w:5] [w:9] [w:13].
-      Um quadrado **clarinho** é uma batida **leve** (SOFT). Veja na página do Amen como fazer.
+      Um quadrado **clarinho** é uma batida **leve**. Veja na página do Amen como fazer.
 
 - layout: recipe
   title: TECHNO
@@ -232,7 +232,7 @@ pages:
   - [HAT, [1, 3, 5, 7, 9, 11, 13, 15]]
   - [OPEN HAT, [16]]
   vibe: >-
-    O dubstep é rápido (140), mas **parece** lento, porque a caixa só bate uma vez por compasso (bar),
+    O dubstep é rápido (140), mas **parece** lento, porque a caixa só bate uma vez por compasso,
     bem no meio, no passo (step) 9. Todo esse espaço vazio é onde entra o baixo wobble gigante (Parte 4).
   level_up: >-
     Ponha um segundo bumbo no passo **8** ou **12** para dar balanço. Coloque também uma palma, CLAP ([b:4]),
@@ -242,7 +242,7 @@ pages:
     items:
     - Monte a receita.
     - Experimente o kit TRAP com o mesmo ritmo.
-    - Grave um rufo (roll) de chimbal com o ARP nos passos 13 a 16.
+    - Grave um rufo de chimbal com o ARP nos passos 13 a 16.
 
 - layout: recipe
   title: DRUM & BASS
@@ -300,7 +300,7 @@ pages:
       right:
       - panel: {marks: ["1 K1 turn", "2 K2 turn", "3 K4 turn"], view: top, screen: live-grid}
       - tip:
-          title: DEIXE COM DOIS COMPASSOS (BARS)
+          title: DEIXE COM DOIS COMPASSOS
           body: >-
             Segure [btn:EDIT] e gire [knob:KNOB 2] um clique para a direita: o beat dobra para 32
             passos (uma cópia dele mesmo). No grid, toque [btn:OCT+] para ver os passos 17–32. Nessa
@@ -310,7 +310,7 @@ pages:
 - class: rec
   kicker: MAIS RECEITAS
   title: Beats bônus
-  lead: Mesma ideia, outros estilos. Escolha o kit, acerte o andamento (tempo) e monte.
+  lead: Mesma ideia, outros estilos. Escolha o kit, acerte o andamento e monte.
   blocks:
   - minirec:
       title: HOUSE
@@ -329,7 +329,7 @@ pages:
       - [KICK, [1, 7, 11]]
       - [CLAP, [9]]
       - [HAT, [1, 3, 5, 7, 9, 11, 13, 14, 15, 16]]
-      note: "No trap, o chimbal é feito de rufos (rolls): grave um rufo com o ARP ([btn:ARP] + [w:5]) nos passos (steps) 13–16."
+      note: "No trap, o chimbal é feito de rufos: grave um rufo com o ARP ([btn:ARP] + [w:5]) nos passos (steps) 13–16."
   - minirec:
       title: BREAKBEAT
       bpm: 132
@@ -344,7 +344,7 @@ pages:
   lead: Seu beat funciona. Agora faça ele **soar** gostoso.
   blocks:
   - cards:
-    - title: Andamento (tempo)
+    - title: Andamento
       body: >-
         Na tela [scr:TRACKS], gire [knob:SELECT]. Ou segure [btn:GLO] e toque [w:16] no ritmo,
         4 vezes. Isso é o **tap tempo**.
@@ -356,10 +356,10 @@ pages:
       body: >-
         Segure [btn:EDIT] e gire [knob:KNOB 1]. Todas as batidas andam um passo (step) para a frente ou
         para trás. Parece um beat totalmente novo!
-    - title: Viradas (fills)
+    - title: Viradas
       body: >-
         Segure [btn:GLO] + segure [w:9]: a bateria faz uma **virada** enquanto você segura.
-        [btn:GLO] + [w:10]: o próximo compasso (bar) inteiro vira uma virada.
+        [btn:GLO] + [w:10]: o próximo compasso inteiro vira uma virada.
     - title: Dobre o beat
       body: >-
         Segure [btn:EDIT] e gire [knob:KNOB 2] para a direita: o beat fica duas vezes mais longo
@@ -372,7 +372,7 @@ pages:
   - tip:
       title: UMA VIRADA QUE SÓ TOCA ÀS VEZES
       body: >-
-        Quer um rufo (roll) de caixa que só toca quando você pede? Segure [btn:SEQ], segure o passo e
+        Quer um rufo de caixa que só toca quando você pede? Segure [btn:SEQ], segure o passo e
         toque [btn:OCT+] até aparecer um [scr:F] pequenininho. Esse passo agora é **SÓ DE VIRADA**.
         Ele só toca quando você segura [btn:GLO] + [w:9]. Coisa de profissional!
   - mission:
